@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "economycraft",
+  "version": "1.4.2",
+  "name": "EconomyCraft",
+  "description": "Simple server-side economy and shop mod.",
+  "authors": ["ReaZip"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.reazip.economycraft.fabric.EconomyCraftFabric"],
+    "client": ["com.reazip.economycraft.fabric.client.EconomyCraftFabricClient"]
+  },
+  "mixins": ["economycraft.mixins.json"],
+  "depends": {
+    "minecraft": "1.21.11",
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "architectury": ">=19.0.1"
+  }
+}
